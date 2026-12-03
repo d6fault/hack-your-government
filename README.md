@@ -6,8 +6,6 @@ This is a list of government agencies that have bug bounty programs or vulnerabi
 
 **Last full review: 1 December 2026.** Every link in this revision was fetched live during that review. Entries whose link could not be confirmed are marked `?` in Notes, and entries whose policy could not be read are marked `Unknown` in Recognition.
 
-> **Note:** This list is not an invitation to hack any of the listed organizations. Ensure that you comply with all listed terms of an organization's vulnerability disclosure policy. Publishing a policy is not the same as authorizing testing: read the scope, the prohibited-activities list, and the disclosure timeline before you touch anything.
-
 ## How to read this list
 
 | Type | Meaning |
